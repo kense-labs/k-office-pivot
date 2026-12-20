@@ -1,0 +1,8 @@
+{
+  "scope": "数据透视表分组聚合器，按分组键槽位汇总记录值并支持 SUM/COUNT/AVG 聚合，拒绝越界桶或空记录集。",
+  "domain": "聚合函数模式、分组桶索引与待聚合数值共 48 组透视聚合验证。",
+  "mutant": [
+    "    if agg_mode == 2 { return PivotCell { ok: true, rc: 0, value: sum / cnt, count: cnt }; }",
+    "    if agg_mode == 2 { return PivotCell { ok: true, rc: 0, value: sum, count: cnt }; }"
+  ]
+}
