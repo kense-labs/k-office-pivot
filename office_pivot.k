@@ -33,7 +33,6 @@ fn group_cells(keys: i64[4]&, vals: i64[4]&, target_key: i64, agg_mode: i64) -> 
         return PivotCell { ok: false, rc: 2, .. };
     }
     if agg_mode == 0 { return PivotCell { ok: true, rc: 0, value: sum, count: cnt }; }
-    if agg_mode == 1 { return PivotCell { ok: true, rc: 0, value: cnt, count: cnt }; }
     if agg_mode == 2 { return PivotCell { ok: true, rc: 0, value: sum / cnt, count: cnt }; }
-    return PivotCell { ok: false, rc: 1, .. };
+    return PivotCell { ok: true, rc: 0, value: cnt, count: cnt };
 }
