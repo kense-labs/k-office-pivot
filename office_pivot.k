@@ -1,7 +1,7 @@
 namespace office_pivot;
 
 import std;
-import .internal.core;
+import .internal.office_pivot_core;
 
 struct PivotCell {
     ok:    bool = false,
@@ -18,7 +18,7 @@ fn pivot_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn group_cells(keys: i64[4]&, vals: i64[4]&, target_key: i64, agg_mode: i64) -> PivotCell {
-    if !core::valid_agg(agg_mode) || target_key < 0 {
+    if !office_pivot_core::valid_agg(agg_mode) || target_key < 0 {
         return PivotCell { ok: false, rc: 1, .. };
     }
     var sum: i64 = 0;
