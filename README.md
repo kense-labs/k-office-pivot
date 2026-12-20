@@ -1,6 +1,6 @@
 # k-office-pivot
 
-K1391 · 数据透视表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1391 · 数据透视表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 数据透视表分组聚合器，按分组键槽位汇总记录值并支持 SUM/COUNT/AVG 聚合，拒绝越界桶或空记录集。
 
@@ -11,7 +11,7 @@ K1391 · 数据透视表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import office_pivot;`：
 
 ```sh
-k add kense-labs/k-office-pivot --version "^0.1.0"
+k add kense-labs/k-office-pivot --version "^0.1.1"
 k lock
 k audit
 ```
