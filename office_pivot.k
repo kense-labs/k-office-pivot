@@ -10,14 +10,14 @@ struct PivotCell {
     count: i64  = 0,
 }
 
-fn pivot_diagnostic(rc: i64) -> const u8[:] {
+inline fn pivot_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_pivot_agg_or_target"; }
     if rc == 2 { return "empty_pivot_group"; }
     return "unknown_error";
 }
 
-fn group_cells(keys: i64[4]&, vals: i64[4]&, target_key: i64, agg_mode: i64) -> PivotCell {
+inline fn group_cells(keys: i64[4]&, vals: i64[4]&, target_key: i64, agg_mode: i64) -> PivotCell {
     if !office_pivot_core::valid_agg(agg_mode) || target_key < 0 {
         return PivotCell { ok: false, rc: 1, .. };
     }
